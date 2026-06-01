@@ -1,0 +1,83 @@
+# =========================
+# Compiled class files
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Eclipse & IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# =========================
+# Maven
+# =========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+!gradle-wrapper.jar
+.gradle-cache/
+
+# =========================
+# Log & Temporary files
+# =========================
+*.log
+logs/
+*.out
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# =========================
+# OS-generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Application-specific & Security (CRITICAL)
+# =========================
+.env
+*.key
+*.pem
+*.p12
+*.crt
+*.cert
+*.jks
+*.keystore
+.aws/
+
+# =========================
+# Infrastructure & MiniStack
+# =========================
+cdk.out/
+.ministack/
+
+# =========================
+# Custom Project Ignores
+# =========================
+api-requests/
+
+# =========================
+# Node & VS Code (Just in case)
+# =========================
+node_modules/
+.vscode/
